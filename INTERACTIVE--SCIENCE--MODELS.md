@@ -5,7 +5,7 @@
  Table 1: Question and Answer
 | SL.NO | QUESTION | ANSWER | OBJECTIVE / FUNCTION /CONSTRAINT |
 |----|----|----|----|
-|1| Should the Van be Manual or Automatic |
+|1| Should the Van be Manual or Automatic | 
 |2| What is the Range of the Van |
 |3| What is the Speed of Van |
 |4| Maximum Weight of the van |
