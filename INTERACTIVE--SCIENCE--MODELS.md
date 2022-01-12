@@ -17,3 +17,8 @@
 |10| What kind of Fire can it extinguish | Forest fire, Household fire, (Controlled fires in its limit of its extinguish | Function |
 |11| what is the fire Resistant | Can Resist high temperature | Objective |
 
+
+                    
+
+
+
