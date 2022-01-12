@@ -2,7 +2,8 @@
  Automatic Controlled Fire Extinguisher Robot.
 ****
 1.1 QUESTIONS and ANSWERS:
- Table 1: Question and Answer
+
+                                                                 Table 1: Question and Answer
 | SL.NO | QUESTION | ANSWER | OBJECTIVE / FUNCTION /CONSTRAINT |
 |----|----|----|----|
 |1| Should the Robot be Manual or Automatic | The Robot is Manually operated with remote | Objective |
