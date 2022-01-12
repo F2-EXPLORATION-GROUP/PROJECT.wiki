@@ -6,7 +6,7 @@
 | SL.NO | QUESTION | ANSWER | OBJECTIVE / FUNCTION /CONSTRAINT |
 |----|----|----|----|
 |1| Should the Van be Manual or Automatic | The Van is Manually operated with remote | Objective |
-|2| What is the Range of the Van | The Range is from Remote |Constraint |
+|2| What is the Range of the Van | The Range is 1km from Remote |Constraint |
 |3| What is the Speed of Van | The van has 60 km/h | Constraint |
 |4| Maximum Weight of the van | The van by itself weighs 1.5 -2 kgs. | Constraint |
 |5| Size of the Van | Hs a frame size of 350-400 mm | Constraint |
