@@ -26,6 +26,9 @@
               It uses A wall of dry Chemicals to extinguish the fire,
               and it can control forest fire and household fire and more.
 
+****
+
+
 
 
                     
