@@ -10,7 +10,7 @@
 |2| What is the Range of the Robot | The Range is 1km  |Constraint |
 |3| What is the Speed of Robot | The Robot has 60 km/h | Constraint |
 |4| Maximum Weight of the Robot | The Robot by itself weighs 1.5 -2 kgs. | Constraint |
-|5| Size of the Robot | Hs a frame size of 350-400 mm | Constraint |
+|5| Size of the Robot | It has a frame size of 350-400 mm | Constraint |
 |6| Maximum Weight Robot can carry | The Robot can carry maximum of 1 -1.5 liters | Constraint  |
 |7| How does it Extinguish Fire | It uses a wall of dry chemicals to extinguish fire | Functions |
 |8| How much area can van extinguish the fire | It can extinguish a fire of 100 cm *100 cm | Constraint | 
@@ -53,7 +53,12 @@
 |SL.NO | Constraints |
 |----|----|
 |1| The Range Of Robot is 1km |
-|2|        
+|2| The Speed of Robot has 60 km/h | 
+|3| The weight of Robot is 1.5 -2 kgs |
+|4| Robot has a frame size of 350-400 mm |
+|5| The Robot can carry maximum of 1 -1.5 liters |
+|6| Robot can extinguish a fire of 100 cm *100 cm  |
+|7| Budget for making Robot 4-5 K (Thousands) |
 
                   
 
