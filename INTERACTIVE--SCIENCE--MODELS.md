@@ -17,6 +17,7 @@
 |9| Budget for making it |4-5 K (Thousands) | Constraint |
 |10| What kind of Fire can it extinguish | Forest fire, Household fire, (Controlled fires in its limit of its extinguish | Function |
 |11| what is the fire Resistant | Can Resist high temperature | Objective |
+|12| what kind of Robot it is | It is ECO Friendly | Objective |
 *****
 ## 1.1 Problem Definition:
                           The Robot is Aromatic and it can resist high temperature,
@@ -36,10 +37,13 @@
 |3| Cost | Robot must be Cost Effective |
 |4| Material used to build Robot | Material used to build must be non toxic and light weight |
 ****
-1.3 Identifying Client's Objectives:
+## 1.3 Identifying Client's Objectives:
                                          Table 3: Objective identifying 
 |SL.NO | Objectives |
-|1|
+|----|----|
+|1| The machine should be Automatic |
+|2| It Can Resist high temperature |
+|3| The machine should be user friendly |
 
 
 
