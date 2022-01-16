@@ -17,6 +17,14 @@
 |9| Budget for making it |4-5 K (Thousands) | Constraint |
 |10| What kind of Fire can it extinguish | Forest fire, Household fire, (Controlled fires in its limit of its extinguish | Function |
 |11| what is the fire Resistant | Can Resist high temperature | Objective |
+*****
+## 1.1 Problem Definition:
+                          The Robot is Aromatic and it can resist high temperature,
+              and it's Range is about 1km and it's maximum weight is about 1.5 to 2 kgs.
+              The size of Robot is 360-400mm,and it can carry 1-1.5 liters .
+              And it can extinguish fire of 100cm*100cm. And the making Cost is about 4-5 K.
+              It uses A wall of dry Chemicals to extinguish the fire, and it can control forest fire and household fire and more.
+
 
 
                     
