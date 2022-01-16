@@ -27,7 +27,19 @@
               and it can control forest fire and household fire and more.
 
 ****
-
+## 1.2 Basic Survey and Requirement's:
+                                                     Table 2: Observation
+|SL.NO | Observation | Requirements |
+|----|----|----|
+|1| weight of Robot | It Should easy Carry and Transportable |
+|2| NO. Of operations |	The Robot should work fine for at least 8 to 10 times |
+|3| Cost | Robot must be Cost Effective |
+|4| Material used to build Robot | Material used to build must be non toxic and light weight |
+****
+1.3 Identifying Client's Objectives:
+                                         Table 3: Objective identifying 
+|SL.NO | Objectives |
+|1|
 
 
 
