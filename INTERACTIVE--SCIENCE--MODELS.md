@@ -29,7 +29,7 @@
 
 ****
 ## 1.2 Basic Survey and Requirement's:
-                                                     Table 2: Observation
+                                       Table 2: Observation
 |SL.NO | Observation | Requirements |
 |----|----|----|
 |1| weight of Robot | It Should easy Carry and Transportable |
@@ -38,12 +38,24 @@
 |4| Material used to build Robot | Material used to build must be non toxic and light weight |
 ****
 ## 1.3 Identifying Client's Objectives:
-                                         Table 3: Objective identifying 
+                                 Table 3: Objectives Identifying 
 |SL.NO | Objectives |
 |----|----|
-|1| The machine should be Automatic |
+|1| The Robot should be Automatic |
 |2| It Can Resist high temperature |
-|3| The machine should be user friendly |
+|3| The Robot should be ECO Friendly |
+
+###  > Problem Definition Of Objectives:
+                           The Robot is Automatic and it can Resist high Temperature ,and it is eco friendly.
+****
+### 1.4 Identifying Constraints:
+                                 Table 4: Constraints Identifying 
+|SL.NO | Constraints |
+|----|----|
+|1| The Range Of Robot is 1km |
+|2|        
+
+                  
 
 
 
