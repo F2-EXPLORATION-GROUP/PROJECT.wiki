@@ -7,4 +7,3 @@
 ****
 
 ### > 2.2 Function Tree:
-![](https://github.com/F2-EXPLORATION-GROUP/PROJECT/blob/main/nk.pdf)
