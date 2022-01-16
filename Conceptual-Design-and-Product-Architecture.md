@@ -6,4 +6,5 @@
 |2| Forest fire, Household fire, and more type of fire Accidents (Controlled fires in its limit of its extinguish) |
 ****
 
-### > 2.2 Function Tree:
+## > 2.2 Function Tree:
+ ![](https://github.com/F2-EXPLORATION-GROUP/PROJECT/blob/main/TREE.jpg)
