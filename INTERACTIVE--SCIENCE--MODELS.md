@@ -6,8 +6,8 @@
                                                                  Table 1: Question and Answer
 | SL.NO | QUESTION | ANSWER | OBJECTIVE / FUNCTION /CONSTRAINT |
 |----|----|----|----|
-|1| Should the Robot be Manual or Automatic | The Robot is Manually operated with remote | Objective |
-|2| What is the Range of the Robot | The Range is 1km from Remote |Constraint |
+|1| Should the Robot be Manual or Automatic | The Robot is Automatic | Objective |
+|2| What is the Range of the Robot | The Range is 1km  |Constraint |
 |3| What is the Speed of Robot | The Robot has 60 km/h | Constraint |
 |4| Maximum Weight of the Robot | The Robot by itself weighs 1.5 -2 kgs. | Constraint |
 |5| Size of the Robot | Hs a frame size of 350-400 mm | Constraint |
